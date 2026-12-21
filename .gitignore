@@ -1,0 +1,7 @@
+/approved/
+/.reviewing/
+/STOP
+/stopped/approved/
+/stopped/.reviewing/
+/stopped/STOP
+.DS_Store
